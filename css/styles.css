@@ -458,8 +458,8 @@ table { border-collapse: collapse; }
   .creds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .creds__col:last-child { grid-column: 1 / -1; }
 }
-@media (max-width: 860px) {
-  body { font-size: 16px; }
+/* The full menu needs about 920px; below that it folds into the Menu button */
+@media (max-width: 980px) {
   .navtoggle { display: inline-flex; }
   .nav {
     display: none; position: absolute; top: var(--bar); left: 0; right: 0;
@@ -469,6 +469,9 @@ table { border-collapse: collapse; }
   .nav.is-open { display: flex; }
   .nav a { padding: var(--s-3) 0; border-bottom: 1px solid var(--rule-dark); font-size: var(--fs-2); }
   .nav .nav__cta { margin-top: var(--s-4); text-align: center; border-bottom: 0; }
+}
+@media (max-width: 860px) {
+  body { font-size: 16px; }
   .hero__grid, .js .hero__grid { grid-template-columns: 1fr; padding: var(--s-7) 0; }
   .hero h1 { font-size: clamp(44px, 13vw, 104px); }
   .section { padding: var(--s-8) 0; }

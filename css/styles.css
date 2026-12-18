@@ -423,6 +423,9 @@ table { border-collapse: collapse; }
 }
 .contact__mail:hover { background: var(--ink); color: var(--orange); text-decoration: none; }
 .contact__alt { margin-top: var(--s-5); font-size: var(--fs-3); font-weight: 800; }
+/* Taller tap areas (44px+ on phones); the negative margins cancel the padding so nothing moves. */
+.contact__mail { padding-block: 12px; margin-bottom: -12px; margin-top: calc(var(--s-3) - 12px); }
+.contact__alt a { display: inline-block; padding-block: 12px; margin-block: -12px; }
 
 /* Footer */
 .footer { background: var(--asphalt); color: var(--on-dark-2); font-size: var(--fs-1); }
